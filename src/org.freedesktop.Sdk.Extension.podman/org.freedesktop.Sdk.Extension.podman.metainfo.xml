@@ -13,8 +13,11 @@
     </p>
   </description>
   <releases>
-    <release version="6.0.4" date="2026-11-20">
+    <release version="6.0.5" date="2026-12-15">
       <description></description>
+    </release>
+    <release version="6.0.4" date="2026-11-20">
+      <description/>
     </release>
     <release version="6.1.4" date="2026-10-12">
       <description/>
