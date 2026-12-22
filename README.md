@@ -17,10 +17,15 @@ scope**. Add both remotes with `--user`, or both system-wide (drop `--user` and 
 mix them, or you will get `requires the runtime ... which was not found`.
 
 ```bash
-flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo
-flatpak remote-add --user --if-not-exists flatpaks https://francoism90.github.io/flatpaks/index.flatpakrepo
+flatpak remote-add --user --if-not-exists francoism90 https://francoism90.github.io/flatpaks/index.flatpakrepo
+# or for shared
+flatpak remote-add --system --if-not-exists francoism90 https://francoism90.github.io/flatpaks/index.flatpakrepo
+```
 
-flatpak install flatpaks org.freedesktop.Sdk.Extension.podman
+Install the app or SDK from the repo:
+
+```bash
+flatpak install francoism90 org.freedesktop.Sdk.Extension.podman
 ```
 
 `flatpak update` keeps them current.
