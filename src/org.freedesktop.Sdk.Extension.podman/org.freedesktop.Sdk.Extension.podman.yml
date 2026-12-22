@@ -38,6 +38,7 @@ modules:
         x-checker-data:
           type: json
           url: https://api.github.com/repos/podman-container-tools/podman/releases/latest
+          is-main-source: true
           tag-query: .tag_name
           timestamp-query: .published_at
           version-query: $tag | sub("^v"; "")
