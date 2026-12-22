@@ -14,8 +14,9 @@ Add the shared remote once (see the [root README](../../README.md#install) for t
 migration from the old per-app remote), then:
 
 ```bash
-flatpak install flatpaks org.freedesktop.Sdk.Extension.podman
-flatpak update
+flatpak install --user francoism90 org.freedesktop.Sdk.Extension.podman
+# or system shared
+flatpak install --system francoism90 org.freedesktop.Sdk.Extension.podman
 ```
 
 To build it yourself instead of using the prebuilt, signed remote, run `bin/build org.freedesktop.Sdk.Extension.podman` from the
