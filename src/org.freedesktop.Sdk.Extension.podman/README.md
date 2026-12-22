@@ -118,6 +118,7 @@ If certain devcontainer images fail to build, you may need to force the Docker f
 To use with [VSCode](https://github.com/flathub/com.visualstudio.code), first allow access to the Podman socket:
 
 ```bash
+flatpak override --user --env=FLATPAK_ENABLE_SDK_EXT=podman com.visualstudio.code
 flatpak override --user --filesystem=xdg-run/podman:ro com.visualstudio.code
 ```
 
@@ -153,20 +154,14 @@ To use this extension with [Zed](https://github.com/flathub/com.zed.Zed) or [Zed
 2. Set the `PODMAN_FLATPAK_FORCE_REMOTE` environment variable to `1` for Zed or Zed Preview:
 
 ```bash
+flatpak override --user --env=FLATPAK_ENABLE_SDK_EXT=podman com.zed.Zed
 flatpak override --user --env=PODMAN_FLATPAK_FORCE_REMOTE=1 com.zed.Zed
-```
-
-```bash
-flatpak override --user --env=PODMAN_FLATPAK_FORCE_REMOTE=1 com.zed.ZedPreview
-```
-
-3. Allow access to the Podman socket:
-
-```bash
 flatpak override --user --filesystem=xdg-run/podman:ro com.zed.Zed
 ```
 
 ```bash
+flatpak override --user --env=FLATPAK_ENABLE_SDK_EXT=podman com.zed.ZedPreview
+flatpak override --user --env=PODMAN_FLATPAK_FORCE_REMOTE=1 com.zed.ZedPreview
 flatpak override --user --filesystem=xdg-run/podman:ro com.zed.ZedPreview
 ```
 
@@ -179,6 +174,7 @@ To use this extension with [PhpStorm](https://github.com/flathub/com.jetbrains.P
 1. Allow access to the Podman socket:
 
 ```bash
+flatpak override --user --env=FLATPAK_ENABLE_SDK_EXT=podman com.jetbrains.PhpStorm
 flatpak override --user --filesystem=xdg-run/podman:ro com.jetbrains.PhpStorm
 ```
 
