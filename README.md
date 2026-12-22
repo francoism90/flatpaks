@@ -25,7 +25,9 @@ flatpak remote-add --system --if-not-exists francoism90 https://francoism90.gith
 Install the app or SDK from the repo:
 
 ```bash
-flatpak install francoism90 org.freedesktop.Sdk.Extension.podman
+flatpak install --user francoism90 org.freedesktop.Sdk.Extension.podman
+# or for shared
+flatpak install --system francoism90 org.freedesktop.Sdk.Extension.podman
 ```
 
 `flatpak update` keeps them current.
